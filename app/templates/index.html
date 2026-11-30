@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Fake News Detector</h1>
+            <p>AI-powered news credibility analysis</p>
+        </header>
+
+        <main>
+            <form method="POST">
+                <label for="news">Enter your news article</label>
+
+                <textarea
+                    id="news"
+                    name="news"
+                    placeholder="Paste your news article here..."
+                    required
+                >{{ news_text }}</textarea>
+
+                <button type="submit">Analyze News</button>
+            </form>
+
+            {% if prediction %}
+                <div class="result">
+                    <h2>Analysis Result</h2>
+                    <p>{{ prediction }}</p>
+                </div>
+            {% endif %}
+        </main>
+
+        <footer>
+            <p>Fake News Detection System | Academic Project</p>
+        </footer>
+    </div>
+
+</body>
+</html>
