@@ -1,0 +1,9 @@
+Model,Experiment,Accuracy,Precision,Recall,F1 Score,True Negative,False Positive,False Negative,True Positive
+Linear SVM,no_stopwords,96.48,96.23,95.98,96.11,6738,216,231,5518
+Linear SVM,english_stopwords,96.18,95.87,95.69,95.78,6717,237,248,5501
+Logistic Regression,no_stopwords,95.66,95.37,95.03,95.2,6689,265,286,5463
+Logistic Regression,english_stopwords,95.59,95.24,95.01,95.12,6681,273,287,5462
+Random Forest,english_stopwords,95.39,95.6,94.16,94.87,6705,249,336,5413
+Random Forest,no_stopwords,94.95,95.0,93.77,94.38,6670,284,358,5391
+Naive Bayes,english_stopwords,86.7,84.23,86.88,85.54,6019,935,754,4995
+Naive Bayes,no_stopwords,85.92,83.29,86.17,84.71,5960,994,795,4954

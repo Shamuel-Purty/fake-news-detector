@@ -1,0 +1,3 @@
+Experiment,Stopwords,Vocabulary Size,Training Records,Testing Records,Training Zero Vectors,Testing Zero Vectors,Training Zero %,Testing Zero %
+english_stopwords,english,10000,50812,12703,30,13,0.06,0.1
+no_stopwords,None,10000,50812,12703,31,9,0.06,0.07

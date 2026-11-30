@@ -1,0 +1,3 @@
+Model,Experiment,Accuracy,Precision,Recall,F1 Score,Training Time
+Random Forest,english_stopwords,95.39,95.4,95.39,95.39,16.7685
+Random Forest,no_stopwords,94.94,94.94,94.94,94.94,25.0065

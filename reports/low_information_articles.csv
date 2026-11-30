@@ -1,0 +1,159 @@
+content,label,character_count,tokens,word_count,unique_word_count,unique_word_ratio,very_short,short_content,low_word_diversity,potentially_low_information,dataset_index
+cool,1,4,['cool'],1,1,1.0,True,True,False,True,185
+franais english espaol,1,22,"['franais', 'english', 'espaol']",3,3,1.0,True,True,False,True,302
+obamas blunder,1,14,"['obamas', 'blunder']",2,2,1.0,True,True,True,True,358
+that would be unconstitutional,1,30,"['that', 'would', 'be', 'unconstitutional']",4,4,1.0,True,True,False,True,1265
+part mother child worship,1,25,"['part', 'mother', 'child', 'worship']",4,4,1.0,True,True,False,True,1534
+graphic supreme court roundup,0,29,"['graphic', 'supreme', 'court', 'roundup']",4,4,1.0,True,True,False,True,1935
+fotodomrudp pravdaru,1,20,"['fotodomrudp', 'pravdaru']",2,2,1.0,True,True,True,True,1957
+cnn washington post predictor,1,29,"['cnn', 'washington', 'post', 'predictor']",4,4,1.0,True,True,False,True,1958
+fotodomru pravda ru pravdaru,1,28,"['fotodomru', 'pravda', 'ru', 'pravdaru']",4,4,1.0,True,True,False,True,2624
+nicely done,1,11,"['nicely', 'done']",2,2,1.0,True,True,True,True,4130
+internet flasher,1,16,"['internet', 'flasher']",2,2,1.0,True,True,True,True,4291
+telegram telegram join,1,22,"['telegram', 'telegram', 'join']",3,2,0.6666666666666666,True,True,True,True,4490
+payday for the devils workmen,1,29,"['payday', 'for', 'the', 'devils', 'workmen']",5,5,1.0,True,True,False,True,5482
+blowed up reeeeal good,1,22,"['blowed', 'up', 'reeeeal', 'good']",4,4,1.0,True,True,False,True,5599
+pravdaru,1,8,['pravdaru'],1,1,1.0,True,True,False,True,6712
+franais espaol italiano deutsch,1,31,"['franais', 'espaol', 'italiano', 'deutsch']",4,4,1.0,True,False,False,True,7137
+part mary worship,1,17,"['part', 'mary', 'worship']",3,3,1.0,True,True,False,True,7465
+she is fit,1,10,"['she', 'is', 'fit']",3,3,1.0,True,True,False,True,7627
+ap pravdaru pravda ru,1,21,"['ap', 'pravdaru', 'pravda', 'ru']",4,4,1.0,True,True,False,True,7920
+white ethnomasochism the movie,1,30,"['white', 'ethnomasochism', 'the', 'movie']",4,4,1.0,True,True,False,True,8156
+afp,1,3,['afp'],1,1,1.0,True,True,False,True,8973
+its always a pleasure,1,21,"['its', 'always', 'a', 'pleasure']",4,4,1.0,True,True,False,True,10173
+rt arabic gmt a rt arabic,1,25,"['rt', 'arabic', 'gmt', 'a', 'rt', 'arabic']",6,4,0.6666666666666666,False,True,False,True,10260
+its kkk has killed in years,1,27,"['its', 'kkk', 'has', 'killed', 'in', 'years']",6,6,1.0,False,True,False,True,10603
+joking thats my mum,1,19,"['joking', 'thats', 'my', 'mum']",4,4,1.0,True,True,False,True,10722
+rt arabic rt arabic,1,19,"['rt', 'arabic', 'rt', 'arabic']",4,2,0.5,True,True,True,True,10906
+g,1,1,['g'],1,1,1.0,True,True,False,True,11358
+in obamaland,1,12,"['in', 'obamaland']",2,2,1.0,True,True,True,True,11695
+pravdaru twitter ceta rt pravdaru,1,33,"['pravdaru', 'twitter', 'ceta', 'rt', 'pravdaru']",5,4,0.8,True,False,False,True,12168
+rt arabic gmt challenger lentaru,1,32,"['rt', 'arabic', 'gmt', 'challenger', 'lentaru']",5,5,1.0,True,False,False,True,12752
+gps,1,3,['gps'],1,1,1.0,True,True,False,True,14872
+franais espaol trke deutsch,1,27,"['franais', 'espaol', 'trke', 'deutsch']",4,4,1.0,True,True,False,True,15084
+rt arabic gmt,1,13,"['rt', 'arabic', 'gmt']",3,3,1.0,True,True,False,True,16179
+i hope nobody got hurt,1,22,"['i', 'hope', 'nobody', 'got', 'hurt']",5,5,1.0,True,True,False,True,16523
+who was marc rich,1,17,"['who', 'was', 'marc', 'rich']",4,4,1.0,True,True,False,True,16630
+generally confusing accounting principles,1,41,"['generally', 'confusing', 'accounting', 'principles']",4,4,1.0,True,False,False,True,17154
+liferu i,1,8,"['liferu', 'i']",2,2,1.0,True,True,True,True,17326
+all day send that shit robert,1,29,"['all', 'day', 'send', 'that', 'shit', 'robert']",6,6,1.0,False,True,False,True,17526
+july latest radio show,1,22,"['july', 'latest', 'radio', 'show']",4,4,1.0,True,True,False,True,17859
+eurostat the guardian yle afd,1,29,"['eurostat', 'the', 'guardian', 'yle', 'afd']",5,5,1.0,True,True,False,True,18192
+pravdaru pravdaru a pravdaru,1,28,"['pravdaru', 'pravdaru', 'a', 'pravdaru']",4,2,0.5,True,True,True,True,18216
+pravda ru,1,9,"['pravda', 'ru']",2,2,1.0,True,True,True,True,18357
+huma abedins muslim dad,1,23,"['huma', 'abedins', 'muslim', 'dad']",4,4,1.0,True,True,False,True,18358
+volkswagen pravdaru,1,19,"['volkswagen', 'pravdaru']",2,2,1.0,True,True,True,True,19971
+amnesty international,1,21,"['amnesty', 'international']",2,2,1.0,True,True,True,True,20115
+hungary resistance activities and potentials,1,44,"['hungary', 'resistance', 'activities', 'and', 'potentials']",5,5,1.0,True,False,False,True,20243
+brilliant,1,9,['brilliant'],1,1,1.0,True,True,False,True,20310
+my mums fitter than her,1,23,"['my', 'mums', 'fitter', 'than', 'her']",5,5,1.0,True,True,False,True,20354
+innocent,1,8,['innocent'],1,1,1.0,True,True,False,True,20422
+seems legit,1,11,"['seems', 'legit']",2,2,1.0,True,True,True,True,20846
+wikileaks wikileaks wikileaks wikileaks wikileaks pravdaru,1,58,"['wikileaks', 'wikileaks', 'wikileaks', 'wikileaks', 'wikileaks', 'pravdaru']",6,2,0.3333333333333333,False,False,True,True,21039
+pravdaru reuters pravdaru,1,25,"['pravdaru', 'reuters', 'pravdaru']",3,2,0.6666666666666666,True,True,True,True,21212
+pravdaru malv gedeon richter ltd,1,32,"['pravdaru', 'malv', 'gedeon', 'richter', 'ltd']",5,5,1.0,True,False,False,True,22069
+i,1,1,['i'],1,1,1.0,True,True,False,True,22725
+he knew,1,7,"['he', 'knew']",2,2,1.0,True,True,True,True,23027
+trumps closing argument,1,23,"['trumps', 'closing', 'argument']",3,3,1.0,True,True,False,True,23442
+wow you sound completely psychotic,1,34,"['wow', 'you', 'sound', 'completely', 'psychotic']",5,5,1.0,True,False,False,True,23459
+ap pravda ru,1,12,"['ap', 'pravda', 'ru']",3,3,1.0,True,True,False,True,23595
+rt arabic a,1,11,"['rt', 'arabic', 'a']",3,3,1.0,True,True,False,True,23922
+liar,1,4,['liar'],1,1,1.0,True,True,False,True,24154
+ap n pravdaru viber whatsapp,1,28,"['ap', 'n', 'pravdaru', 'viber', 'whatsapp']",5,5,1.0,True,True,False,True,24230
+thank you china,1,15,"['thank', 'you', 'china']",3,3,1.0,True,True,False,True,25271
+good guy,1,8,"['good', 'guy']",2,2,1.0,True,True,True,True,26213
+goodbye with the trash,1,22,"['goodbye', 'with', 'the', 'trash']",4,4,1.0,True,True,False,True,26297
+world war,1,9,"['world', 'war']",2,2,1.0,True,True,True,True,27245
+f patriot o thaad,1,17,"['f', 'patriot', 'o', 'thaad']",4,4,1.0,True,True,False,True,27259
+agreed,1,6,['agreed'],1,1,1.0,True,True,False,True,27428
+he is alive,1,11,"['he', 'is', 'alive']",3,3,1.0,True,True,False,True,28927
+trump all the way,1,17,"['trump', 'all', 'the', 'way']",4,4,1.0,True,True,False,True,29243
+good one doc,1,12,"['good', 'one', 'doc']",3,3,1.0,True,True,False,True,29737
+dumptrump and hillary m,1,23,"['dumptrump', 'and', 'hillary', 'm']",4,4,1.0,True,True,False,True,29835
+xxi daily mail,1,14,"['xxi', 'daily', 'mail']",3,3,1.0,True,True,False,True,29963
+max militaryrussia pravda ru wu,1,31,"['max', 'militaryrussia', 'pravda', 'ru', 'wu']",5,5,1.0,True,False,False,True,30211
+nhk,1,3,['nhk'],1,1,1.0,True,True,False,True,30628
+f,1,1,['f'],1,1,1.0,True,True,False,True,31572
+more conspiracy bull stit,1,25,"['more', 'conspiracy', 'bull', 'stit']",4,4,1.0,True,True,False,True,32342
+kremlinru pravda ru,1,19,"['kremlinru', 'pravda', 'ru']",3,3,1.0,True,True,False,True,32384
+hangingjpg x kb,1,15,"['hangingjpg', 'x', 'kb']",3,3,1.0,True,True,False,True,32751
+hillarys watergate,1,18,"['hillarys', 'watergate']",2,2,1.0,True,True,True,True,32954
+leach say no more,1,17,"['leach', 'say', 'no', 'more']",4,4,1.0,True,True,False,True,33104
+globovision telegram telegram join,1,34,"['globovision', 'telegram', 'telegram', 'join']",4,3,0.75,True,False,False,True,33841
+parts obelisks the cross origins,1,32,"['parts', 'obelisks', 'the', 'cross', 'origins']",5,5,1.0,True,False,False,True,33888
+part religious fraud,1,20,"['part', 'religious', 'fraud']",3,3,1.0,True,True,False,True,34223
+rt arabic gmt rt arabic,1,23,"['rt', 'arabic', 'gmt', 'rt', 'arabic']",5,3,0.6,True,True,False,True,34767
+milru pravdaru pravdaru wu pravdaru,1,35,"['milru', 'pravdaru', 'pravdaru', 'wu', 'pravdaru']",5,3,0.6,True,False,False,True,34783
+synchronized makeup,1,19,"['synchronized', 'makeup']",2,2,1.0,True,True,True,True,34851
+boy look at that flame,1,22,"['boy', 'look', 'at', 'that', 'flame']",5,5,1.0,True,True,False,True,35417
+google quotdonald trump pedophilequot,1,37,"['google', 'quotdonald', 'trump', 'pedophilequot']",4,4,1.0,True,False,False,True,35968
+science pravdaru pravdaru,1,25,"['science', 'pravdaru', 'pravdaru']",3,2,0.6666666666666666,True,True,True,True,36344
+rt,1,2,['rt'],1,1,1.0,True,True,False,True,36368
+x,1,1,['x'],1,1,1.0,True,True,False,True,36667
+rt arabic gmt antigen epitopes,1,30,"['rt', 'arabic', 'gmt', 'antigen', 'epitopes']",5,5,1.0,True,True,False,True,36715
+rt telegram telegram join,1,25,"['rt', 'telegram', 'telegram', 'join']",4,3,0.75,True,True,False,True,37056
+moveon org live trading news,1,28,"['moveon', 'org', 'live', 'trading', 'news']",5,5,1.0,True,True,False,True,38605
+obamas weakness is very dangerous,1,33,"['obamas', 'weakness', 'is', 'very', 'dangerous']",5,5,1.0,True,False,False,True,39190
+allies cringe,1,13,"['allies', 'cringe']",2,2,1.0,True,True,True,True,39714
+not likely,1,10,"['not', 'likely']",2,2,1.0,True,True,True,True,39927
+rt arabic gmt a,1,15,"['rt', 'arabic', 'gmt', 'a']",4,4,1.0,True,True,False,True,39966
+florida for trump,1,17,"['florida', 'for', 'trump']",3,3,1.0,True,True,False,True,41714
+i am dazzeled by bullshit,1,25,"['i', 'am', 'dazzeled', 'by', 'bullshit']",5,5,1.0,True,True,False,True,42539
+israel,1,6,['israel'],1,1,1.0,True,True,False,True,42782
+it,1,2,['it'],1,1,1.0,True,True,False,True,43172
+he lied period,1,14,"['he', 'lied', 'period']",3,3,1.0,True,True,False,True,43323
+out of america good bye,1,23,"['out', 'of', 'america', 'good', 'bye']",5,5,1.0,True,True,False,True,43626
+rip vine trending,1,17,"['rip', 'vine', 'trending']",3,3,1.0,True,True,False,True,44790
+nbc news,1,8,"['nbc', 'news']",2,2,1.0,True,True,True,True,45415
+racist drivel,1,13,"['racist', 'drivel']",2,2,1.0,True,True,True,True,46022
+sad little xenophobe,1,20,"['sad', 'little', 'xenophobe']",3,3,1.0,True,True,False,True,46437
+part saints saints,1,18,"['part', 'saints', 'saints']",3,2,0.6666666666666666,True,True,True,True,47129
+great article,1,13,"['great', 'article']",2,2,1.0,True,True,True,True,47243
+literally dogs are too tasty,1,28,"['literally', 'dogs', 'are', 'too', 'tasty']",5,5,1.0,True,True,False,True,47753
+horseshit,1,9,['horseshit'],1,1,1.0,True,True,False,True,48249
+a no brainer,1,12,"['a', 'no', 'brainer']",3,3,1.0,True,True,False,True,48681
+down a billion more to go,1,25,"['down', 'a', 'billion', 'more', 'to', 'go']",6,6,1.0,False,True,False,True,48837
+is that what this article said,1,30,"['is', 'that', 'what', 'this', 'article', 'said']",6,6,1.0,False,True,False,True,48884
+trump victory for sure,1,22,"['trump', 'victory', 'for', 'sure']",4,4,1.0,True,True,False,True,48927
+web eset n eset,1,15,"['web', 'eset', 'n', 'eset']",4,3,0.75,True,True,False,True,49257
+calexit yes david swanson,1,25,"['calexit', 'yes', 'david', 'swanson']",4,4,1.0,True,True,False,True,51129
+humas weiner dogs hillary,1,25,"['humas', 'weiner', 'dogs', 'hillary']",4,4,1.0,True,True,False,True,51448
+fotodomrudp pravdaru pravda ru,1,30,"['fotodomrudp', 'pravdaru', 'pravda', 'ru']",4,4,1.0,True,True,False,True,51460
+x los angeles times,1,19,"['x', 'los', 'angeles', 'times']",4,4,1.0,True,True,False,True,51804
+ceta ceta telegram telegram join,1,32,"['ceta', 'ceta', 'telegram', 'telegram', 'join']",5,3,0.6,True,False,False,True,51891
+teslas on fire oh wait,1,22,"['teslas', 'on', 'fire', 'oh', 'wait']",5,5,1.0,True,True,False,True,52003
+world war hillary vs trump,1,26,"['world', 'war', 'hillary', 'vs', 'trump']",5,5,1.0,True,True,False,True,52213
+baldegar,1,8,['baldegar'],1,1,1.0,True,True,False,True,52946
+that brewed up well and good,1,28,"['that', 'brewed', 'up', 'well', 'and', 'good']",6,6,1.0,False,True,False,True,53709
+flashback what if remixed,1,25,"['flashback', 'what', 'if', 'remixed']",4,4,1.0,True,True,False,True,54266
+ahits aloha snack bar,1,21,"['ahits', 'aloha', 'snack', 'bar']",4,4,1.0,True,True,False,True,54364
+pravdaru pravdaru pravdaru,1,26,"['pravdaru', 'pravdaru', 'pravdaru']",3,1,0.3333333333333333,True,True,True,True,54571
+kremlinru xiii pravda ru,1,24,"['kremlinru', 'xiii', 'pravda', 'ru']",4,4,1.0,True,True,False,True,55266
+kellicottia bostoniensis telegram telegram join,1,47,"['kellicottia', 'bostoniensis', 'telegram', 'telegram', 'join']",5,4,0.8,True,False,False,True,55304
+are u dumb,1,10,"['are', 'u', 'dumb']",3,3,1.0,True,True,False,True,56354
+pravda ru pravda ru,1,19,"['pravda', 'ru', 'pravda', 'ru']",4,2,0.5,True,True,True,True,56773
+cool and true,1,13,"['cool', 'and', 'true']",3,3,1.0,True,True,False,True,57150
+stock on fire,1,13,"['stock', 'on', 'fire']",3,3,1.0,True,True,False,True,57241
+viva la trumpinistas,1,20,"['viva', 'la', 'trumpinistas']",3,3,1.0,True,True,False,True,57265
+xiii pravda ru,1,14,"['xiii', 'pravda', 'ru']",3,3,1.0,True,True,False,True,57460
+ap n pravdaru c pravda ru,1,25,"['ap', 'n', 'pravdaru', 'c', 'pravda', 'ru']",6,6,1.0,False,True,False,True,58442
+we tested on some folks,1,23,"['we', 'tested', 'on', 'some', 'folks']",5,5,1.0,True,True,False,True,59096
+surely you josh,1,15,"['surely', 'you', 'josh']",3,3,1.0,True,True,False,True,59135
+twitter netflix amazon,1,22,"['twitter', 'netflix', 'amazon']",3,3,1.0,True,True,False,True,59157
+which countries abstained,1,25,"['which', 'countries', 'abstained']",3,3,1.0,True,True,False,True,59289
+wallmart,1,8,['wallmart'],1,1,1.0,True,True,False,True,60364
+pravdaru wall street journal pravdaru,1,37,"['pravdaru', 'wall', 'street', 'journal', 'pravdaru']",5,4,0.8,True,False,False,True,60452
+thats a blowtorch,1,17,"['thats', 'a', 'blowtorch']",3,3,1.0,True,True,False,True,60520
+sounds good pedro,1,17,"['sounds', 'good', 'pedro']",3,3,1.0,True,True,False,True,60714
+pravdaru health effects institutes pravdaru,1,43,"['pravdaru', 'health', 'effects', 'institutes', 'pravdaru']",5,4,0.8,True,False,False,True,60768
+pravdaru fotodomrudp,1,20,"['pravdaru', 'fotodomrudp']",2,2,1.0,True,True,True,True,60888
+ha good one,1,11,"['ha', 'good', 'one']",3,3,1.0,True,True,False,True,61184
+pravdaru pravdaru,1,17,"['pravdaru', 'pravdaru']",2,1,0.5,True,True,True,True,61930
+afp reuters pravda ru pravdaru,1,30,"['afp', 'reuters', 'pravda', 'ru', 'pravdaru']",5,5,1.0,True,True,False,True,62057
+tonlinede,1,9,['tonlinede'],1,1,1.0,True,True,False,True,62287
+starcraft hell its about time,1,29,"['starcraft', 'hell', 'its', 'about', 'time']",5,5,1.0,True,True,False,True,62379
+ap pravdaru pravdaru pravda ru,1,30,"['ap', 'pravdaru', 'pravdaru', 'pravda', 'ru']",5,4,0.8,True,True,False,True,62540
+boycott the nfl,1,15,"['boycott', 'the', 'nfl']",3,3,1.0,True,True,False,True,62555
+fotodomru pravdaru ii pravdaru,1,30,"['fotodomru', 'pravdaru', 'ii', 'pravdaru']",4,3,0.75,True,True,False,True,62763
+ludicrous,1,9,['ludicrous'],1,1,1.0,True,True,False,True,62915
+live feed inauguration,1,22,"['live', 'feed', 'inauguration']",3,3,1.0,True,True,False,True,63030
